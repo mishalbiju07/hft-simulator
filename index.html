@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HFT Trading Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>High Frequency Trading Engine</h1>
+<h2>Stock: Apple Inc (AAPL)</h2>
+
+<div class="panel">
+
+<h3>Market Prices</h3>
+
+<p>
+NASDAQ Price:
+<span id="priceA"></span>
+<span id="arrowA"></span>
+</p>
+
+<p>
+NYSE Price:
+<span id="priceB"></span>
+<span id="arrowB"></span>
+</p>
+
+</div>
+
+<div class="panel">
+
+<h3>Trading Metrics</h3>
+
+<p>Total Profit: <span id="profit">0</span></p>
+<p>Trade Count: <span id="trades">0</span></p>
+
+</div>
+
+<div class="panel">
+
+<h3>Risk Analysis</h3>
+
+<p>Risk Exposure: <span id="risk"></span>%</p>
+
+</div>
+
+<div class="panel">
+
+<h3>Latency Analysis</h3>
+
+<p>Current Latency: <span id="latency"></span> ms</p>
+<p>Average Latency: <span id="avgLatency"></span> ms</p>
+<p>Max Latency: <span id="maxLatency"></span> ms</p>
+
+</div>
+
+<div class="panel">
+
+<h3>Order Book</h3>
+
+<div class="orderbook">
+
+<div>
+<h4>Bids</h4>
+<div id="bids"></div>
+</div>
+
+<div>
+<h4>Asks</h4>
+<div id="asks"></div>
+</div>
+
+</div>
+
+</div>
+
+<div class="panel">
+
+<button onclick="startEngine()">Start Engine</button>
+<button onclick="stopEngine()">Stop Engine</button>
+
+</div>
+
+<div class="panel">
+
+<h3>Trade Log</h3>
+
+<div id="log"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
